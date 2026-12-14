@@ -67,6 +67,12 @@
     <th align="center" width="170">기술</th>
   </tr>
   <tr>
+    <td align="center">⏱</td>
+    <td><a href="https://github.com/doyeon012/teum#readme"><b>틈</b></a></td>
+    <td>빈 시간(틈)에 맞춰 하는 개인·그룹 챌린지 앱 (1인 개발, <a href="https://teum-chi.vercel.app">웹 배포</a>)</td>
+    <td align="center"><code>Expo</code> <code>NestJS</code> <code>PostgreSQL</code></td>
+  </tr>
+  <tr>
     <td align="center">📅</td>
     <td><a href="https://github.com/doyeon012/MoEasy-backend#readme"><b>MoEasy</b></a></td>
     <td>모임을 더 쉽게 도와주는 웹 서비스 (팀 백엔드)</td>
