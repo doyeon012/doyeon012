@@ -81,7 +81,7 @@
   <tr>
     <td align="center">👥</td>
     <td><a href="https://github.com/Introducing-developer-friends"><b>개친소 (DevFriend)</b></a></td>
-    <td>명함 기반 개발자 SNS<br/>백엔드 1인 개발 · 프론트 주도 · 2024.10 ~ 2024.12</td>
+    <td>명함 기반 개발자 SNS<br/>백엔드 1인 · 2024.10 ~ 2024.12</td>
     <td align="center"><code>NestJS</code> <code>MySQL</code> <code>React</code><br/><code>AWS</code> <code>GitHub Actions</code></td>
   </tr>
   <tr>
